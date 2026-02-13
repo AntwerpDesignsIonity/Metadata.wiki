@@ -5,9 +5,6 @@
 </a>
 
 <br>
-<img src="https://img.icons8.com/external-gradient-icons-maxicons/85/000000/external-chip-artificial-intelligence-gradient-icons-maxicons.png" alt="IoT Chip Icon" />
-
-<br><br>
 
 <a href="https://www.linkedin.com/in/ionity"><img src="https://img.shields.io/badge/Author-Johan_van_Antwerp-0056b3?style=for-the-badge&logo=linkedin" /></a>
 <a href="https://www.ionity.today"><img src="https://img.shields.io/badge/System-IONITY_OS-000000?style=for-the-badge&logo=ubuntu" /></a>
